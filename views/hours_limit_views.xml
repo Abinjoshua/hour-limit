@@ -9,7 +9,7 @@
             <xpath expr="//field[@name='user_ids']" position="after">
                 <div>
                     <group>
-                        <field name="hours_per_day"/>
+                        <field name="hours_per_day" style="min-width:5rem"/>
                     </group>
                 </div>
             </xpath>
